@@ -84,7 +84,7 @@ dependencies = [
     "traitlets==5.14.3",
     "twine==6.1.0",
     "tzdata==2025.2",
-    "urllib3==2.4.0",
+    "urllib3==2.8.0",
     "virtualenv==20.31.2",
     "wcwidth==0.2.13",
     "wget>=3.2",
