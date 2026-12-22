@@ -72,7 +72,7 @@ dependencies = [
     "rich==14.0.0",
     "scikit-learn==1.6.1",
     "scipy==1.15.2",
-    "setuptools==80.3.1",
+    "setuptools==84.1.0",
     "six==1.17.0",
     "stack-data==0.6.3",
     "tensorflow-intel==0.0.1",
