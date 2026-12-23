@@ -57,7 +57,7 @@ dependencies = [
     "prompt-toolkit==3.0.50",
     "psutil==7.0.0",
     "pure-eval==0.2.3",
-    "pygments==2.19.1",
+    "pygments==2.20.0",
     "pyinstaller==6.13.0",
     "pyinstaller-hooks-contrib==2025.4",
     "pyparsing==3.2.1",
